@@ -15,3 +15,6 @@ end`
 or
 `if songStart then
 end`
+
+all the shit put in that will load when the song starts
+
