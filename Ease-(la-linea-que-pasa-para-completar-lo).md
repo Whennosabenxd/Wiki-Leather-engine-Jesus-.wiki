@@ -3,6 +3,11 @@ I will use the name of how is found in the code, sou you can copy and pasted :)
 
 Usare imagenes de adobe animated por que es el unico que vi que tenia la grafica
 
+Por peticion obvia de jesus aqui otra vez un tutorial de tweens en los shaders  -- Es el mismo del tutorial de los shaders
+
+tweenShaderProperty("nombre que le pusiste", "que valor afectar (zoom, angle, no se quu otra madre)", "valor", tiempo, nombre de un tween descuida si no pones nada aun se activa)
+
+si no te gusto el tiempo para que pasara el shader pues puedes reducirlo o aumentarlo, ya que tambien admite milisegundos
 ## Whats is ease?
 Es una grafica que pasa la accion osea imagina una grafica abajo el tiempo para completarlo y el de arriba el porcentaje de cuanto ha hecho para llegar a completar la accion
 
